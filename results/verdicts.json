@@ -1,0 +1,17 @@
+{
+  "outcome_status": {
+    "absent/ok": 288,
+    "different/ok": 172,
+    "different/wrong": 260,
+    "match/ok": 260,
+    "match/wrong": 172
+  },
+  "recognized_errors": {
+    "different/absent/absent": 260,
+    "match/absent/absent": 172
+  },
+  "totals": {
+    "both": 432,
+    "fully_correct": 720
+  }
+}

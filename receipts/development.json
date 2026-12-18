@@ -1,0 +1,1679 @@
+{
+  "requests": {
+    "inputs": 313421,
+    "limits": 0,
+    "measured": 926,
+    "ok": 942,
+    "outputs": 6735,
+    "sent": 942,
+    "setup": 16,
+    "terminals": 926
+  },
+  "results": {
+    "counterfactual": {
+      "A": {
+        "proved_triples": 72,
+        "same_plan": 69
+      },
+      "B": {
+        "proved_triples": 72,
+        "same_plan": 69
+      },
+      "C": {
+        "proved_triples": 72,
+        "same_plan": 67
+      },
+      "D": {
+        "proved_triples": 72,
+        "same_plan": 64
+      }
+    },
+    "groups": {
+      "BC": {
+        "changed_plan_BC": 2,
+        "clusters": 24,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 108,
+          "B": 108,
+          "C": 108,
+          "D": 108
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 108,
+        "outcomes": {
+          "A": {
+            "absent": 16,
+            "different": 40,
+            "match": 52
+          },
+          "B": {
+            "absent": 16,
+            "different": 40,
+            "match": 52
+          },
+          "C": {
+            "absent": 16,
+            "different": 40,
+            "match": 52
+          },
+          "D": {
+            "absent": 16,
+            "different": 40,
+            "match": 52
+          }
+        },
+        "plans": {
+          "A": {
+            "keyset": 108
+          },
+          "B": {
+            "keyset": 108
+          },
+          "C": {
+            "fused": 2,
+            "keyset": 106
+          },
+          "D": {
+            "fused": 4,
+            "keyset": 104
+          }
+        }
+      },
+      "CB": {
+        "changed_plan_BC": 0,
+        "clusters": 24,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 108,
+          "B": 108,
+          "C": 108,
+          "D": 108
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 108,
+        "outcomes": {
+          "A": {
+            "absent": 20,
+            "different": 44,
+            "match": 44
+          },
+          "B": {
+            "absent": 20,
+            "different": 44,
+            "match": 44
+          },
+          "C": {
+            "absent": 20,
+            "different": 44,
+            "match": 44
+          },
+          "D": {
+            "absent": 20,
+            "different": 44,
+            "match": 44
+          }
+        },
+        "plans": {
+          "A": {
+            "fused": 4,
+            "keyset": 104
+          },
+          "B": {
+            "fused": 4,
+            "keyset": 104
+          },
+          "C": {
+            "fused": 4,
+            "keyset": 104
+          },
+          "D": {
+            "fused": 4,
+            "keyset": 103,
+            "select": 1
+          }
+        }
+      },
+      "absent": {
+        "changed_plan_BC": 1,
+        "clusters": 6,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 36,
+          "B": 36,
+          "C": 36,
+          "D": 36
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 36,
+        "outcomes": {
+          "A": {
+            "absent": 36
+          },
+          "B": {
+            "absent": 36
+          },
+          "C": {
+            "absent": 36
+          },
+          "D": {
+            "absent": 36
+          }
+        },
+        "plans": {
+          "A": {
+            "keyset": 36
+          },
+          "B": {
+            "keyset": 36
+          },
+          "C": {
+            "fused": 1,
+            "keyset": 35
+          },
+          "D": {
+            "fused": 1,
+            "keyset": 35
+          }
+        }
+      },
+      "hidden": {
+        "changed_plan_BC": 1,
+        "clusters": 12,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 72,
+          "B": 72,
+          "C": 72,
+          "D": 72
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 72,
+        "outcomes": {
+          "A": {
+            "different": 24,
+            "match": 48
+          },
+          "B": {
+            "different": 24,
+            "match": 48
+          },
+          "C": {
+            "different": 24,
+            "match": 48
+          },
+          "D": {
+            "different": 24,
+            "match": 48
+          }
+        },
+        "plans": {
+          "A": {
+            "fused": 2,
+            "keyset": 70
+          },
+          "B": {
+            "fused": 2,
+            "keyset": 70
+          },
+          "C": {
+            "fused": 3,
+            "keyset": 69
+          },
+          "D": {
+            "fused": 3,
+            "keyset": 69
+          }
+        }
+      },
+      "id": {
+        "changed_plan_BC": 2,
+        "clusters": 12,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 108,
+          "B": 108,
+          "C": 108,
+          "D": 108
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 108,
+        "outcomes": {
+          "A": {
+            "absent": 18,
+            "different": 42,
+            "match": 48
+          },
+          "B": {
+            "absent": 18,
+            "different": 42,
+            "match": 48
+          },
+          "C": {
+            "absent": 18,
+            "different": 42,
+            "match": 48
+          },
+          "D": {
+            "absent": 18,
+            "different": 42,
+            "match": 48
+          }
+        },
+        "plans": {
+          "A": {
+            "fused": 3,
+            "keyset": 105
+          },
+          "B": {
+            "fused": 3,
+            "keyset": 105
+          },
+          "C": {
+            "fused": 5,
+            "keyset": 103
+          },
+          "D": {
+            "fused": 7,
+            "keyset": 101
+          }
+        }
+      },
+      "id/16/hidden": {
+        "changed_plan_BC": 0,
+        "clusters": 3,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 18,
+          "B": 18,
+          "C": 18,
+          "D": 18
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 18,
+        "outcomes": {
+          "A": {
+            "different": 6,
+            "match": 12
+          },
+          "B": {
+            "different": 6,
+            "match": 12
+          },
+          "C": {
+            "different": 6,
+            "match": 12
+          },
+          "D": {
+            "different": 6,
+            "match": 12
+          }
+        },
+        "plans": {
+          "A": {
+            "fused": 2,
+            "keyset": 16
+          },
+          "B": {
+            "fused": 2,
+            "keyset": 16
+          },
+          "C": {
+            "fused": 2,
+            "keyset": 16
+          },
+          "D": {
+            "fused": 2,
+            "keyset": 16
+          }
+        }
+      },
+      "id/16/visible": {
+        "changed_plan_BC": 0,
+        "clusters": 3,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 9,
+          "B": 9,
+          "C": 9,
+          "D": 9
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 9,
+        "outcomes": {
+          "A": {
+            "different": 6,
+            "match": 3
+          },
+          "B": {
+            "different": 6,
+            "match": 3
+          },
+          "C": {
+            "different": 6,
+            "match": 3
+          },
+          "D": {
+            "different": 6,
+            "match": 3
+          }
+        },
+        "plans": {
+          "A": {
+            "fused": 1,
+            "keyset": 8
+          },
+          "B": {
+            "fused": 1,
+            "keyset": 8
+          },
+          "C": {
+            "fused": 1,
+            "keyset": 8
+          },
+          "D": {
+            "fused": 2,
+            "keyset": 7
+          }
+        }
+      },
+      "id/2/visible": {
+        "changed_plan_BC": 0,
+        "clusters": 3,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 27,
+          "B": 27,
+          "C": 27,
+          "D": 27
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 27,
+        "outcomes": {
+          "A": {
+            "different": 12,
+            "match": 15
+          },
+          "B": {
+            "different": 12,
+            "match": 15
+          },
+          "C": {
+            "different": 12,
+            "match": 15
+          },
+          "D": {
+            "different": 12,
+            "match": 15
+          }
+        },
+        "plans": {
+          "A": {
+            "keyset": 27
+          },
+          "B": {
+            "keyset": 27
+          },
+          "C": {
+            "keyset": 27
+          },
+          "D": {
+            "keyset": 27
+          }
+        }
+      },
+      "id/9/hidden": {
+        "changed_plan_BC": 1,
+        "clusters": 3,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 18,
+          "B": 18,
+          "C": 18,
+          "D": 18
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 18,
+        "outcomes": {
+          "A": {
+            "different": 6,
+            "match": 12
+          },
+          "B": {
+            "different": 6,
+            "match": 12
+          },
+          "C": {
+            "different": 6,
+            "match": 12
+          },
+          "D": {
+            "different": 6,
+            "match": 12
+          }
+        },
+        "plans": {
+          "A": {
+            "keyset": 18
+          },
+          "B": {
+            "keyset": 18
+          },
+          "C": {
+            "fused": 1,
+            "keyset": 17
+          },
+          "D": {
+            "fused": 1,
+            "keyset": 17
+          }
+        }
+      },
+      "id/9/visible": {
+        "changed_plan_BC": 0,
+        "clusters": 3,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 9,
+          "B": 9,
+          "C": 9,
+          "D": 9
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 9,
+        "outcomes": {
+          "A": {
+            "different": 6,
+            "match": 3
+          },
+          "B": {
+            "different": 6,
+            "match": 3
+          },
+          "C": {
+            "different": 6,
+            "match": 3
+          },
+          "D": {
+            "different": 6,
+            "match": 3
+          }
+        },
+        "plans": {
+          "A": {
+            "keyset": 9
+          },
+          "B": {
+            "keyset": 9
+          },
+          "C": {
+            "keyset": 9
+          },
+          "D": {
+            "keyset": 9
+          }
+        }
+      },
+      "id/None/absent": {
+        "changed_plan_BC": 1,
+        "clusters": 3,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 18,
+          "B": 18,
+          "C": 18,
+          "D": 18
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 18,
+        "outcomes": {
+          "A": {
+            "absent": 18
+          },
+          "B": {
+            "absent": 18
+          },
+          "C": {
+            "absent": 18
+          },
+          "D": {
+            "absent": 18
+          }
+        },
+        "plans": {
+          "A": {
+            "keyset": 18
+          },
+          "B": {
+            "keyset": 18
+          },
+          "C": {
+            "fused": 1,
+            "keyset": 17
+          },
+          "D": {
+            "fused": 1,
+            "keyset": 17
+          }
+        }
+      },
+      "id/None/visible": {
+        "changed_plan_BC": 0,
+        "clusters": 3,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 9,
+          "B": 9,
+          "C": 9,
+          "D": 9
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 9,
+        "outcomes": {
+          "A": {
+            "different": 6,
+            "match": 3
+          },
+          "B": {
+            "different": 6,
+            "match": 3
+          },
+          "C": {
+            "different": 6,
+            "match": 3
+          },
+          "D": {
+            "different": 6,
+            "match": 3
+          }
+        },
+        "plans": {
+          "A": {
+            "keyset": 9
+          },
+          "B": {
+            "keyset": 9
+          },
+          "C": {
+            "keyset": 9
+          },
+          "D": {
+            "fused": 1,
+            "keyset": 8
+          }
+        }
+      },
+      "linked": {
+        "changed_plan_BC": 0,
+        "clusters": 12,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 108,
+          "B": 108,
+          "C": 108,
+          "D": 108
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 108,
+        "outcomes": {
+          "A": {
+            "absent": 18,
+            "different": 42,
+            "match": 48
+          },
+          "B": {
+            "absent": 18,
+            "different": 42,
+            "match": 48
+          },
+          "C": {
+            "absent": 18,
+            "different": 42,
+            "match": 48
+          },
+          "D": {
+            "absent": 18,
+            "different": 42,
+            "match": 48
+          }
+        },
+        "plans": {
+          "A": {
+            "fused": 1,
+            "keyset": 107
+          },
+          "B": {
+            "fused": 1,
+            "keyset": 107
+          },
+          "C": {
+            "fused": 1,
+            "keyset": 107
+          },
+          "D": {
+            "fused": 1,
+            "keyset": 106,
+            "select": 1
+          }
+        }
+      },
+      "linked/16/hidden": {
+        "changed_plan_BC": 0,
+        "clusters": 3,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 18,
+          "B": 18,
+          "C": 18,
+          "D": 18
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 18,
+        "outcomes": {
+          "A": {
+            "different": 6,
+            "match": 12
+          },
+          "B": {
+            "different": 6,
+            "match": 12
+          },
+          "C": {
+            "different": 6,
+            "match": 12
+          },
+          "D": {
+            "different": 6,
+            "match": 12
+          }
+        },
+        "plans": {
+          "A": {
+            "keyset": 18
+          },
+          "B": {
+            "keyset": 18
+          },
+          "C": {
+            "keyset": 18
+          },
+          "D": {
+            "keyset": 18
+          }
+        }
+      },
+      "linked/16/visible": {
+        "changed_plan_BC": 0,
+        "clusters": 3,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 9,
+          "B": 9,
+          "C": 9,
+          "D": 9
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 9,
+        "outcomes": {
+          "A": {
+            "different": 6,
+            "match": 3
+          },
+          "B": {
+            "different": 6,
+            "match": 3
+          },
+          "C": {
+            "different": 6,
+            "match": 3
+          },
+          "D": {
+            "different": 6,
+            "match": 3
+          }
+        },
+        "plans": {
+          "A": {
+            "keyset": 9
+          },
+          "B": {
+            "keyset": 9
+          },
+          "C": {
+            "keyset": 9
+          },
+          "D": {
+            "keyset": 9
+          }
+        }
+      },
+      "linked/2/visible": {
+        "changed_plan_BC": 0,
+        "clusters": 3,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 27,
+          "B": 27,
+          "C": 27,
+          "D": 27
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 27,
+        "outcomes": {
+          "A": {
+            "different": 12,
+            "match": 15
+          },
+          "B": {
+            "different": 12,
+            "match": 15
+          },
+          "C": {
+            "different": 12,
+            "match": 15
+          },
+          "D": {
+            "different": 12,
+            "match": 15
+          }
+        },
+        "plans": {
+          "A": {
+            "fused": 1,
+            "keyset": 26
+          },
+          "B": {
+            "fused": 1,
+            "keyset": 26
+          },
+          "C": {
+            "fused": 1,
+            "keyset": 26
+          },
+          "D": {
+            "fused": 1,
+            "keyset": 26
+          }
+        }
+      },
+      "linked/9/hidden": {
+        "changed_plan_BC": 0,
+        "clusters": 3,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 18,
+          "B": 18,
+          "C": 18,
+          "D": 18
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 18,
+        "outcomes": {
+          "A": {
+            "different": 6,
+            "match": 12
+          },
+          "B": {
+            "different": 6,
+            "match": 12
+          },
+          "C": {
+            "different": 6,
+            "match": 12
+          },
+          "D": {
+            "different": 6,
+            "match": 12
+          }
+        },
+        "plans": {
+          "A": {
+            "keyset": 18
+          },
+          "B": {
+            "keyset": 18
+          },
+          "C": {
+            "keyset": 18
+          },
+          "D": {
+            "keyset": 18
+          }
+        }
+      },
+      "linked/9/visible": {
+        "changed_plan_BC": 0,
+        "clusters": 3,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 9,
+          "B": 9,
+          "C": 9,
+          "D": 9
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 9,
+        "outcomes": {
+          "A": {
+            "different": 6,
+            "match": 3
+          },
+          "B": {
+            "different": 6,
+            "match": 3
+          },
+          "C": {
+            "different": 6,
+            "match": 3
+          },
+          "D": {
+            "different": 6,
+            "match": 3
+          }
+        },
+        "plans": {
+          "A": {
+            "keyset": 9
+          },
+          "B": {
+            "keyset": 9
+          },
+          "C": {
+            "keyset": 9
+          },
+          "D": {
+            "keyset": 8,
+            "select": 1
+          }
+        }
+      },
+      "linked/None/absent": {
+        "changed_plan_BC": 0,
+        "clusters": 3,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 18,
+          "B": 18,
+          "C": 18,
+          "D": 18
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 18,
+        "outcomes": {
+          "A": {
+            "absent": 18
+          },
+          "B": {
+            "absent": 18
+          },
+          "C": {
+            "absent": 18
+          },
+          "D": {
+            "absent": 18
+          }
+        },
+        "plans": {
+          "A": {
+            "keyset": 18
+          },
+          "B": {
+            "keyset": 18
+          },
+          "C": {
+            "keyset": 18
+          },
+          "D": {
+            "keyset": 18
+          }
+        }
+      },
+      "linked/None/visible": {
+        "changed_plan_BC": 0,
+        "clusters": 3,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 9,
+          "B": 9,
+          "C": 9,
+          "D": 9
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 9,
+        "outcomes": {
+          "A": {
+            "different": 6,
+            "match": 3
+          },
+          "B": {
+            "different": 6,
+            "match": 3
+          },
+          "C": {
+            "different": 6,
+            "match": 3
+          },
+          "D": {
+            "different": 6,
+            "match": 3
+          }
+        },
+        "plans": {
+          "A": {
+            "keyset": 9
+          },
+          "B": {
+            "keyset": 9
+          },
+          "C": {
+            "keyset": 9
+          },
+          "D": {
+            "keyset": 9
+          }
+        }
+      },
+      "overall": {
+        "changed_plan_BC": 2,
+        "clusters": 24,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 216,
+          "B": 216,
+          "C": 216,
+          "D": 216
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 216,
+        "outcomes": {
+          "A": {
+            "absent": 36,
+            "different": 84,
+            "match": 96
+          },
+          "B": {
+            "absent": 36,
+            "different": 84,
+            "match": 96
+          },
+          "C": {
+            "absent": 36,
+            "different": 84,
+            "match": 96
+          },
+          "D": {
+            "absent": 36,
+            "different": 84,
+            "match": 96
+          }
+        },
+        "plans": {
+          "A": {
+            "fused": 4,
+            "keyset": 212
+          },
+          "B": {
+            "fused": 4,
+            "keyset": 212
+          },
+          "C": {
+            "fused": 6,
+            "keyset": 210
+          },
+          "D": {
+            "fused": 8,
+            "keyset": 207,
+            "select": 1
+          }
+        }
+      },
+      "visible": {
+        "changed_plan_BC": 0,
+        "clusters": 24,
+        "contrasts": {
+          "BA": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "CB": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "DC": {
+            "cluster_mean_pp": 0,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "correct": {
+          "A": 108,
+          "B": 108,
+          "C": 108,
+          "D": 108
+        },
+        "errors": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "malformed": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "n": 108,
+        "outcomes": {
+          "A": {
+            "different": 60,
+            "match": 48
+          },
+          "B": {
+            "different": 60,
+            "match": 48
+          },
+          "C": {
+            "different": 60,
+            "match": 48
+          },
+          "D": {
+            "different": 60,
+            "match": 48
+          }
+        },
+        "plans": {
+          "A": {
+            "fused": 2,
+            "keyset": 106
+          },
+          "B": {
+            "fused": 2,
+            "keyset": 106
+          },
+          "C": {
+            "fused": 2,
+            "keyset": 106
+          },
+          "D": {
+            "fused": 4,
+            "keyset": 103,
+            "select": 1
+          }
+        }
+      }
+    },
+    "triples": 72
+  },
+  "schedule_sha256": "42b74173f1bb789cba5e0ec486ce33f107e353819137f6006f270c37aac656a7",
+  "scripted": false
+}

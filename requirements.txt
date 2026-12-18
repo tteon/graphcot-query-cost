@@ -1,0 +1,4 @@
+httpx==0.28.1
+JPype1==1.6.0
+matplotlib==3.10.3
+neo4j==5.28.2

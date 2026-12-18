@@ -1,0 +1,179 @@
+{
+  "seed": 42,
+  "dev": [
+    31400,
+    31401,
+    31402,
+    31403,
+    31404,
+    31405
+  ],
+  "targets": [
+    85,
+    85,
+    249,
+    249,
+    null,
+    null
+  ],
+  "windows": {
+    "early": [
+      16,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      16
+    ],
+    "uniform": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "late": [
+      16,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      16
+    ]
+  },
+  "repeats": 3,
+  "graph": "agent-skew-v1",
+  "boots": [
+    {
+      "cell": "N1",
+      "ranks": 3,
+      "model": "deepseek-v4.1-flash",
+      "apc": false,
+      "rust": false,
+      "k": 0,
+      "asynchronous": true
+    },
+    {
+      "cell": "A1",
+      "ranks": 3,
+      "model": "deepseek-v4.1-flash",
+      "apc": true,
+      "rust": false,
+      "k": 0,
+      "asynchronous": true
+    },
+    {
+      "cell": "B1",
+      "ranks": 3,
+      "model": "deepseek-v4.1-flash",
+      "apc": true,
+      "rust": true,
+      "k": 0,
+      "asynchronous": true
+    },
+    {
+      "cell": "C1",
+      "ranks": 3,
+      "model": "deepseek-v4.1-flash",
+      "apc": true,
+      "rust": true,
+      "k": 5,
+      "asynchronous": true
+    },
+    {
+      "cell": "D1",
+      "ranks": 3,
+      "model": "deepseek-v4.1-flash",
+      "apc": true,
+      "rust": false,
+      "k": 5,
+      "asynchronous": true
+    },
+    {
+      "cell": "D2",
+      "ranks": 3,
+      "model": "deepseek-v4.1-flash",
+      "apc": true,
+      "rust": false,
+      "k": 5,
+      "asynchronous": true
+    },
+    {
+      "cell": "C2",
+      "ranks": 3,
+      "model": "deepseek-v4.1-flash",
+      "apc": true,
+      "rust": true,
+      "k": 5,
+      "asynchronous": true
+    },
+    {
+      "cell": "B2",
+      "ranks": 3,
+      "model": "deepseek-v4.1-flash",
+      "apc": true,
+      "rust": true,
+      "k": 0,
+      "asynchronous": true
+    },
+    {
+      "cell": "A2",
+      "ranks": 3,
+      "model": "deepseek-v4.1-flash",
+      "apc": true,
+      "rust": false,
+      "k": 0,
+      "asynchronous": true
+    },
+    {
+      "cell": "N2",
+      "ranks": 3,
+      "model": "deepseek-v4.1-flash",
+      "apc": false,
+      "rust": false,
+      "k": 0,
+      "asynchronous": true
+    }
+  ],
+  "window_seconds": 10800,
+  "reserve_s": 900,
+  "paths": [
+    "fixed",
+    "agent"
+  ],
+  "fixed_out": 4,
+  "agent_cap": 128,
+  "turn_cap": 17,
+  "deadline_s": 65
+}

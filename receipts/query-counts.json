@@ -1,0 +1,35 @@
+{
+  "id": {
+    "all_fused": 108,
+    "all_select": 198,
+    "details": 87,
+    "diagnostic": 108,
+    "draws": 108,
+    "initial_plan_calls": 350,
+    "joint": 3,
+    "pages": 260,
+    "witnesses": 0
+  },
+  "linked": {
+    "all_fused": 108,
+    "all_select": 198,
+    "details": 89,
+    "diagnostic": 540,
+    "draws": 108,
+    "initial_plan_calls": 1149,
+    "joint": 1,
+    "pages": 251,
+    "witnesses": 808
+  },
+  "overall": {
+    "all_fused": 216,
+    "all_select": 396,
+    "details": 176,
+    "diagnostic": 648,
+    "draws": 216,
+    "initial_plan_calls": 1499,
+    "joint": 4,
+    "pages": 511,
+    "witnesses": 808
+  }
+}

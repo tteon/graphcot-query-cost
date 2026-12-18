@@ -1,0 +1,134 @@
+{
+  "extra_requests_histogram": {
+    "1": 154,
+    "2": 62
+  },
+  "initial": [
+    {
+      "count": 1,
+      "examined": 1,
+      "mode": "id",
+      "plan": "fused",
+      "positive": true
+    },
+    {
+      "count": 35,
+      "examined": 1,
+      "mode": "id",
+      "plan": "keyset",
+      "positive": true
+    },
+    {
+      "count": 9,
+      "examined": 2,
+      "mode": "id",
+      "plan": "keyset",
+      "positive": true
+    },
+    {
+      "count": 9,
+      "examined": 3,
+      "mode": "id",
+      "plan": "keyset",
+      "positive": true
+    },
+    {
+      "count": 9,
+      "examined": 9,
+      "mode": "id",
+      "plan": "keyset",
+      "positive": true
+    },
+    {
+      "count": 9,
+      "examined": 10,
+      "mode": "id",
+      "plan": "keyset",
+      "positive": true
+    },
+    {
+      "count": 9,
+      "examined": 16,
+      "mode": "id",
+      "plan": "keyset",
+      "positive": false
+    },
+    {
+      "count": 1,
+      "examined": 16,
+      "mode": "id",
+      "plan": "fused",
+      "positive": true
+    },
+    {
+      "count": 8,
+      "examined": 16,
+      "mode": "id",
+      "plan": "keyset",
+      "positive": true
+    },
+    {
+      "count": 9,
+      "examined": 17,
+      "mode": "id",
+      "plan": "keyset",
+      "positive": false
+    },
+    {
+      "count": 1,
+      "examined": 17,
+      "mode": "id",
+      "plan": "fused",
+      "positive": true
+    },
+    {
+      "count": 8,
+      "examined": 17,
+      "mode": "id",
+      "plan": "keyset",
+      "positive": true
+    },
+    {
+      "count": 36,
+      "examined": 1,
+      "mode": "linked",
+      "plan": "keyset",
+      "positive": true
+    },
+    {
+      "count": 1,
+      "examined": 2,
+      "mode": "linked",
+      "plan": "fused",
+      "positive": true
+    },
+    {
+      "count": 17,
+      "examined": 2,
+      "mode": "linked",
+      "plan": "keyset",
+      "positive": true
+    },
+    {
+      "count": 18,
+      "examined": 9,
+      "mode": "linked",
+      "plan": "keyset",
+      "positive": true
+    },
+    {
+      "count": 18,
+      "examined": 16,
+      "mode": "linked",
+      "plan": "keyset",
+      "positive": false
+    },
+    {
+      "count": 18,
+      "examined": 16,
+      "mode": "linked",
+      "plan": "keyset",
+      "positive": true
+    }
+  ]
+}

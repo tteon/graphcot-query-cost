@@ -1,0 +1,20 @@
+{
+  "counts": {
+    "absent": 12,
+    "binding_tests": 1,
+    "cap_tests": 6,
+    "different": 28,
+    "extra_boundaries": 10,
+    "match": 32,
+    "triples": 24,
+    "worlds": 72
+  },
+  "proof_comparisons": 332,
+  "sha256": "c811e9b901412a63ceb93f86e31a195cc8dd09045b5827dc8cfbfd496fd22d97",
+  "wide_candidate_rows": {
+    "full": 1024,
+    "fused": 1,
+    "keyset": 896,
+    "select": 1
+  }
+}
